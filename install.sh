@@ -121,10 +121,10 @@ REPLACE="
 # Set what you want to display when installing your module
 
 print_modname() {
-  ui_print "*******************************"
-  ui_print "      NetErnels 2.0 modules    "
-  ui_print "      ~ @neternels             "
-  ui_print "*******************************"
+  ui_print "**********************************"
+  ui_print "        wfm v1.0.0 module         "
+  ui_print " @neternels (modified by @naosil) "
+  ui_print "**********************************"
 }
 
 # Copy/extract your module files into $MODPATH in on_install.

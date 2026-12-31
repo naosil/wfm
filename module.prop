@@ -1,6 +1,6 @@
-id=neternels-modules
-name=NetErnels kernel modules.
-version=v2.0
-versionCode=2004
-author=neternels
-description=NetErnels kernel modules for NetHunter usage with aircrack-ng drivers.
+id=wfm
+name=Wireless Firmware Module
+version=v1.0.0
+versionCode=1000
+author=neternels (modified by @naosil)
+description=Module that contain various firmware for nethunter and support aircrack-ng.
